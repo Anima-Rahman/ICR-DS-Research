@@ -36,7 +36,7 @@ ICR-DS-Research/
 ├── README.md
 ├── docs/
 │   └── figures/
-│       └── stat\\\_architecture.png  # Add your STAT diagram here
+│       └── stat\\\_architecture.png
 ├── LICENSE
 ├── CITATION.cff
 ├── requirements.txt
@@ -114,7 +114,7 @@ The exact PyTorch and CUDA versions have not been pinned in this repository. For
 Clone the repository and enter its directory:
 
 ```bash
-git clone <YOUR-GITHUB-REPOSITORY-URL>
+git clone https://github.com/Anima-Rahman/ICR-DS-Research.git
 cd ICR-DS-Research
 ```
 
